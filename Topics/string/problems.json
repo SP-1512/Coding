@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T09:12:55.026Z",
+  "updatedAt": "2026-12-27T10:34:50.602Z",
   "problems": [
     {
       "frontendId": "28",
@@ -844,6 +844,26 @@
           "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.py",
           "sha": "15e418976c4ee115b28020be8f8baf94c434022a",
           "lastSyncedAt": "2026-10-21T07:23:33.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "fee9c924cf132a74a2c242f85194b027972a41be",
+          "lastSyncedAt": "2026-12-27T10:34:50.602Z"
         }
       ]
     }
