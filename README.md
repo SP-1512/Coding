@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 129 | 25 | 3 |
+| 158 | 130 | 25 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 15 days | 46 |
+| 4 days | 15 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-20 | 1 |
 | 2026-10-21 | 2 |
 | 2026-10-22 | 5 |
 | 2026-10-23 | 2 |
@@ -30,17 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-24 | 3 |
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 71 | 45% |
-| Math | 49 | 31% |
-| String | 42 | 27% |
+| Math | 50 | 32% |
+| String | 43 | 27% |
 | Hash Table | 30 | 19% |
-| Sorting | 26 | 17% |
-| Simulation | 19 | 12% |
+| Sorting | 26 | 16% |
+| Simulation | 20 | 13% |
 | Two Pointers | 19 | 12% |
 | Database | 13 | 8% |
 | Counting | 11 | 7% |
@@ -74,7 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 49 |
+| [Math](Topics/math/) | 50 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
@@ -87,11 +87,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 19 |
+| [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 26 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 42 |
+| [String](Topics/string/) | 43 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 19 |
