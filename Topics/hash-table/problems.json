@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-26T06:34:54.246Z",
+  "updatedAt": "2026-12-29T17:16:20.675Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.py",
           "sha": "15e418976c4ee115b28020be8f8baf94c434022a",
           "lastSyncedAt": "2026-10-21T07:23:33.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3668",
+      "title": "Restore Finishing Order",
+      "slug": "restore-finishing-order",
+      "problemName": "3668-restore-finishing-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-finishing-order/",
+      "folderPath": "3668-restore-finishing-order/",
+      "readmePath": "3668-restore-finishing-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3668-restore-finishing-order.py",
+          "path": "3668-restore-finishing-order/3668-restore-finishing-order.py",
+          "sha": "a6f67a3a745a8aeb379494b5693df394205a838f",
+          "lastSyncedAt": "2026-12-29T17:16:20.675Z"
         }
       ]
     },
