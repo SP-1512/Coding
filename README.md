@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 163 | 134 | 26 | 3 |
+| 164 | 135 | 26 | 3 |
 
 ## Activity
 
@@ -29,14 +29,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-29 | 5 |
+| 2026-12-29 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 47% |
-| Math | 50 | 31% |
+| Array | 76 | 46% |
+| Math | 51 | 31% |
 | String | 43 | 26% |
 | Hash Table | 31 | 19% |
 | Sorting | 28 | 17% |
@@ -74,7 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 31 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 50 |
+| [Math](Topics/math/) | 51 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
