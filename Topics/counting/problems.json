@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-10-21T07:28:30.155Z",
+  "updatedAt": "2026-12-29T17:33:57.559Z",
   "problems": [
     {
       "frontendId": "169",
@@ -204,6 +204,26 @@
           "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "9b1816e029e299ae35cfe140af5b8f1d61ec557d",
           "lastSyncedAt": "2026-10-21T07:26:48.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3467",
+      "title": "Transform Array by Parity",
+      "slug": "transform-array-by-parity",
+      "problemName": "3467-transform-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transform-array-by-parity/",
+      "folderPath": "3467-transform-array-by-parity/",
+      "readmePath": "3467-transform-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3467-transform-array-by-parity.py",
+          "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.py",
+          "sha": "2a292527d93eb8785c3baac7c3e2d7d370ef3d47",
+          "lastSyncedAt": "2026-12-29T17:33:57.559Z"
         }
       ]
     },
