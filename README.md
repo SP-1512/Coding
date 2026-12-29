@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 130 | 25 | 3 |
+| 159 | 131 | 25 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 15 days | 47 |
+| 1 days | 15 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-21 | 2 |
 | 2026-10-22 | 5 |
 | 2026-10-23 | 2 |
 | 2026-10-24 | 1 |
@@ -30,18 +29,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 71 | 45% |
-| Math | 50 | 32% |
+| Array | 72 | 45% |
+| Math | 50 | 31% |
 | String | 43 | 27% |
 | Hash Table | 30 | 19% |
-| Sorting | 26 | 16% |
+| Sorting | 27 | 17% |
 | Simulation | 20 | 13% |
-| Two Pointers | 19 | 12% |
+| Two Pointers | 20 | 13% |
 | Database | 13 | 8% |
 | Counting | 11 | 7% |
 | Bit Manipulation | 7 | 4% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 72 |
+| [Array](Topics/array/) | 73 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -89,11 +89,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 26 |
+| [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 43 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 19 |
+| [Two Pointers](Topics/two-pointers/) | 20 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
