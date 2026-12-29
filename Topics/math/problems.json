@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-27T10:34:50.602Z",
+  "updatedAt": "2026-12-29T17:27:34.493Z",
   "problems": [
     {
       "frontendId": "9",
@@ -824,6 +824,26 @@
           "path": "2894-divisible-and-non-divisible-sums-difference/2894-divisible-and-non-divisible-sums-difference.py",
           "sha": "dfb10ffc96b919e7dfaf5937dd266e08584c05dd",
           "lastSyncedAt": "2026-10-21T07:23:47.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3099",
+      "title": "Harshad Number",
+      "slug": "harshad-number",
+      "problemName": "3099-harshad-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/harshad-number/",
+      "folderPath": "3099-harshad-number/",
+      "readmePath": "3099-harshad-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3099-harshad-number.py",
+          "path": "3099-harshad-number/3099-harshad-number.py",
+          "sha": "c1ee6e0840c170a53095d024a6535db0509b72e0",
+          "lastSyncedAt": "2026-12-29T17:27:34.493Z"
         }
       ]
     },
