@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 164 | 135 | 26 | 3 |
+| 165 | 136 | 26 | 3 |
 
 ## Activity
 
@@ -29,28 +29,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-29 | 6 |
+| 2026-12-29 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 46% |
+| Array | 77 | 47% |
 | Math | 51 | 31% |
 | String | 43 | 26% |
 | Hash Table | 31 | 19% |
-| Sorting | 28 | 17% |
+| Sorting | 29 | 18% |
 | Two Pointers | 23 | 14% |
 | Simulation | 20 | 12% |
 | Database | 13 | 8% |
-| Counting | 11 | 7% |
+| Counting | 12 | 7% |
 | Bit Manipulation | 7 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 77 |
+| [Array](Topics/array/) | 78 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -58,7 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
-| [Counting](Topics/counting/) | 11 |
+| [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 13 |
@@ -89,7 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 28 |
+| [Sorting](Topics/sorting/) | 29 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 43 |
 | [String Matching](Topics/string-matching/) | 3 |
