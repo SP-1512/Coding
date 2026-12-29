@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 162 | 133 | 26 | 3 |
+| 163 | 134 | 26 | 3 |
 
 ## Activity
 
@@ -29,16 +29,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-29 | 4 |
+| 2026-12-29 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 46% |
+| Array | 76 | 47% |
 | Math | 50 | 31% |
-| String | 43 | 27% |
-| Hash Table | 30 | 19% |
+| String | 43 | 26% |
+| Hash Table | 31 | 19% |
 | Sorting | 28 | 17% |
 | Two Pointers | 23 | 14% |
 | Simulation | 20 | 12% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 76 |
+| [Array](Topics/array/) | 77 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -71,7 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 4 |
-| [Hash Table](Topics/hash-table/) | 30 |
+| [Hash Table](Topics/hash-table/) | 31 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Math](Topics/math/) | 50 |
