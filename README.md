@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 165 | 136 | 26 | 3 |
+| 166 | 137 | 26 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 48 |
+| 2 days | 15 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-22 | 5 |
 | 2026-10-23 | 2 |
 | 2026-10-24 | 1 |
 | 2026-10-27 | 2 |
@@ -30,16 +29,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 77 | 47% |
+| Array | 78 | 47% |
 | Math | 51 | 31% |
 | String | 43 | 26% |
-| Hash Table | 31 | 19% |
-| Sorting | 29 | 18% |
+| Hash Table | 32 | 19% |
+| Sorting | 30 | 18% |
 | Two Pointers | 23 | 14% |
 | Simulation | 20 | 12% |
 | Database | 13 | 8% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 78 |
+| [Array](Topics/array/) | 79 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -70,8 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 4 |
-| [Hash Table](Topics/hash-table/) | 31 |
+| [Greedy](Topics/greedy/) | 5 |
+| [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Math](Topics/math/) | 51 |
@@ -89,7 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 29 |
+| [Sorting](Topics/sorting/) | 30 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 43 |
 | [String Matching](Topics/string-matching/) | 3 |
