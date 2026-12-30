@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 167 | 138 | 26 | 3 |
+| 168 | 139 | 26 | 3 |
 
 ## Activity
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
@@ -37,10 +37,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: | ---: |
 | Array | 79 | 47% |
 | Math | 52 | 31% |
-| String | 43 | 26% |
+| String | 44 | 26% |
 | Hash Table | 33 | 20% |
-| Sorting | 31 | 19% |
-| Two Pointers | 23 | 14% |
+| Sorting | 31 | 18% |
+| Two Pointers | 24 | 14% |
 | Simulation | 20 | 12% |
 | Database | 13 | 8% |
 | Counting | 12 | 7% |
@@ -64,7 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Database](Topics/database/) | 13 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -91,9 +91,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 31 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 43 |
+| [String](Topics/string/) | 44 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 23 |
+| [Two Pointers](Topics/two-pointers/) | 24 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
