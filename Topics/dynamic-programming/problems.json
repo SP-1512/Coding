@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T05:15:07.251Z",
+  "updatedAt": "2026-12-30T09:23:58.465Z",
   "problems": [
     {
       "frontendId": "121",
@@ -64,6 +64,26 @@
           "path": "0343-integer-break/0343-integer-break.py",
           "sha": "53c63f6ce7def146a7453c9c9e02cbd7b0f4b94b",
           "lastSyncedAt": "2026-12-15T05:15:07.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0392-is-subsequence.py",
+          "path": "0392-is-subsequence/0392-is-subsequence.py",
+          "sha": "e8c844dad25c88857ca8e5c35b1f853392666d66",
+          "lastSyncedAt": "2026-12-30T09:23:58.465Z"
         }
       ]
     },
