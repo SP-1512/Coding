@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 172 | 143 | 26 | 3 |
+| 173 | 144 | 26 | 3 |
 
 ## Activity
 
@@ -29,15 +29,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
-| 2026-12-30 | 7 |
+| 2026-12-30 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 81 | 47% |
-| Math | 56 | 33% |
-| String | 44 | 26% |
+| Array | 82 | 47% |
+| Math | 56 | 32% |
+| String | 44 | 25% |
 | Hash Table | 33 | 19% |
 | Sorting | 31 | 18% |
 | Two Pointers | 24 | 14% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 82 |
+| [Array](Topics/array/) | 83 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
