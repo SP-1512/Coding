@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:06:06.541Z",
+  "updatedAt": "2026-12-30T09:26:12.721Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1524,6 +1524,26 @@
           "path": "3467-transform-array-by-parity/3467-transform-array-by-parity.py",
           "sha": "2a292527d93eb8785c3baac7c3e2d7d370ef3d47",
           "lastSyncedAt": "2026-12-29T17:33:57.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3512",
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "problemName": "3512-minimum-operations-to-make-array-sum-divisible-by-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/",
+      "folderPath": "3512-minimum-operations-to-make-array-sum-divisible-by-k/",
+      "readmePath": "3512-minimum-operations-to-make-array-sum-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3512-minimum-operations-to-make-array-sum-divisible-by-k.py",
+          "path": "3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.py",
+          "sha": "ba36f6c3469e47d712b1da06a86fabbe79d84e31",
+          "lastSyncedAt": "2026-12-30T09:26:12.721Z"
         }
       ]
     },
