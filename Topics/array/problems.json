@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T09:40:41.622Z",
+  "updatedAt": "2026-12-30T10:32:00.982Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1424,6 +1424,26 @@
           "path": "3065-minimum-operations-to-exceed-threshold-value-i/3065-minimum-operations-to-exceed-threshold-value-i.py",
           "sha": "f4ccdd88cbe6a3dbd6238e89bac2fc7392f0e68e",
           "lastSyncedAt": "2026-10-21T07:21:36.051Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3131",
+      "title": "Find the Integer Added to Array I",
+      "slug": "find-the-integer-added-to-array-i",
+      "problemName": "3131-find-the-integer-added-to-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-integer-added-to-array-i/",
+      "folderPath": "3131-find-the-integer-added-to-array-i/",
+      "readmePath": "3131-find-the-integer-added-to-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3131-find-the-integer-added-to-array-i.py",
+          "path": "3131-find-the-integer-added-to-array-i/3131-find-the-integer-added-to-array-i.py",
+          "sha": "7413f617232119ce7da00b04b51b5821ccc3878d",
+          "lastSyncedAt": "2026-12-30T10:32:00.982Z"
         }
       ]
     },
