@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 170 | 141 | 26 | 3 |
+| 171 | 142 | 26 | 3 |
 
 ## Activity
 
@@ -29,14 +29,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
-| 2026-12-30 | 5 |
+| 2026-12-30 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 80 | 47% |
-| Math | 54 | 32% |
+| Math | 55 | 32% |
 | String | 44 | 26% |
 | Hash Table | 33 | 19% |
 | Sorting | 31 | 18% |
@@ -74,10 +74,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 33 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 54 |
+| [Math](Topics/math/) | 55 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
-| [Number Theory](Topics/number-theory/) | 5 |
+| [Number Theory](Topics/number-theory/) | 6 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Primality Test](Topics/primality-test/) | 1 |
