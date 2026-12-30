@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T09:28:04.154Z",
+  "updatedAt": "2026-12-30T09:33:24.638Z",
   "problems": [
     {
       "frontendId": "9",
@@ -1004,6 +1004,26 @@
           "path": "3536-maximum-product-of-two-digits/3536-maximum-product-of-two-digits.py",
           "sha": "5fa9554da98a0c34b80c69b6771d761708e8a821",
           "lastSyncedAt": "2026-10-23T13:19:04.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "problemName": "3658-gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/gcd-of-odd-and-even-sums/",
+      "folderPath": "3658-gcd-of-odd-and-even-sums/",
+      "readmePath": "3658-gcd-of-odd-and-even-sums/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3658-gcd-of-odd-and-even-sums.py",
+          "path": "3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.py",
+          "sha": "129530a8fec749f6c9231850258ed58fe6cab454",
+          "lastSyncedAt": "2026-12-30T09:33:24.638Z"
         }
       ]
     },
