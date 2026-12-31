@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T10:32:00.982Z",
+  "updatedAt": "2026-12-31T06:25:09.385Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1324,6 +1324,26 @@
           "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.py",
           "sha": "99cdb36e7eba014ea75acd56021a936bd22b25b3",
           "lastSyncedAt": "2026-12-14T08:56:55.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2733",
+      "title": "Neither Minimum nor Maximum",
+      "slug": "neither-minimum-nor-maximum",
+      "problemName": "2733-neither-minimum-nor-maximum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/neither-minimum-nor-maximum/",
+      "folderPath": "2733-neither-minimum-nor-maximum/",
+      "readmePath": "2733-neither-minimum-nor-maximum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2733-neither-minimum-nor-maximum.py",
+          "path": "2733-neither-minimum-nor-maximum/2733-neither-minimum-nor-maximum.py",
+          "sha": "caee1ac2af108320e3d1fe59f62b829ac9b85213",
+          "lastSyncedAt": "2026-12-31T06:25:09.385Z"
         }
       ]
     },
