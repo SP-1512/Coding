@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 180 | 151 | 26 | 3 |
+| 181 | 151 | 27 | 3 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
-| 2026-12-31 | 7 |
+| 2026-12-31 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 85 | 47% |
+| Array | 86 | 48% |
 | Math | 58 | 32% |
 | String | 47 | 26% |
+| Sorting | 35 | 19% |
 | Hash Table | 34 | 19% |
-| Sorting | 34 | 19% |
-| Two Pointers | 25 | 14% |
+| Two Pointers | 26 | 14% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
 | Counting | 12 | 7% |
@@ -50,13 +50,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 86 |
+| [Array](Topics/array/) | 87 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
@@ -85,15 +85,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 34 |
+| [Sorting](Topics/sorting/) | 35 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 47 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 25 |
+| [Two Pointers](Topics/two-pointers/) | 26 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
