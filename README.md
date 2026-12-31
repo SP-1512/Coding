@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 173 | 144 | 26 | 3 |
+| 174 | 145 | 26 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 15 days | 49 |
+| 3 days | 15 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-23 | 2 |
 | 2026-10-24 | 1 |
 | 2026-10-27 | 2 |
 | 2026-12-09 | 1 |
@@ -30,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
@@ -37,12 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: | ---: |
 | Array | 82 | 47% |
 | Math | 56 | 32% |
-| String | 44 | 25% |
+| String | 45 | 26% |
 | Hash Table | 33 | 19% |
 | Sorting | 31 | 18% |
 | Two Pointers | 24 | 14% |
-| Simulation | 20 | 12% |
-| Database | 13 | 8% |
+| Simulation | 20 | 11% |
+| Database | 13 | 7% |
 | Counting | 12 | 7% |
 | Bit Manipulation | 8 | 5% |
 
@@ -91,7 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 31 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 44 |
+| [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 24 |
