@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T09:40:41.622Z",
+  "updatedAt": "2026-12-31T06:10:39.578Z",
   "problems": [
     {
       "frontendId": "9",
@@ -964,6 +964,26 @@
           "path": "3300-minimum-element-after-replacement-with-digit-sum/3300-minimum-element-after-replacement-with-digit-sum.py",
           "sha": "37c26021fe7810c84f297929fe4976fe1025925c",
           "lastSyncedAt": "2026-12-30T09:40:41.622Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3492",
+      "title": "Maximum Containers on a Ship",
+      "slug": "maximum-containers-on-a-ship",
+      "problemName": "3492-maximum-containers-on-a-ship",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-containers-on-a-ship/",
+      "folderPath": "3492-maximum-containers-on-a-ship/",
+      "readmePath": "3492-maximum-containers-on-a-ship/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3492-maximum-containers-on-a-ship.py",
+          "path": "3492-maximum-containers-on-a-ship/3492-maximum-containers-on-a-ship.py",
+          "sha": "94e225c49ccac0db0c19c0a96b82c9918f25569d",
+          "lastSyncedAt": "2026-12-31T06:10:39.578Z"
         }
       ]
     },
