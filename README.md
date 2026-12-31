@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 179 | 150 | 26 | 3 |
+| 180 | 151 | 26 | 3 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
-| 2026-12-31 | 6 |
+| 2026-12-31 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 47% |
+| Array | 85 | 47% |
 | Math | 58 | 32% |
 | String | 47 | 26% |
 | Hash Table | 34 | 19% |
-| Sorting | 33 | 18% |
-| Two Pointers | 24 | 13% |
+| Sorting | 34 | 19% |
+| Two Pointers | 25 | 14% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
 | Counting | 12 | 7% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 85 |
+| [Array](Topics/array/) | 86 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -89,11 +89,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 33 |
+| [Sorting](Topics/sorting/) | 34 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 47 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 24 |
+| [Two Pointers](Topics/two-pointers/) | 25 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
