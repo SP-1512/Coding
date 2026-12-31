@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T09:06:06.541Z",
+  "updatedAt": "2026-12-31T09:31:50.052Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "5f620ecd76eb7b6e8e0833cbf2660f12774d9320",
           "lastSyncedAt": "2026-10-21T07:28:30.155Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0409-longest-palindrome.py",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.py",
+          "sha": "ae412b3ed98db6032fdd1d2cf73f6ddbe43c7781",
+          "lastSyncedAt": "2026-12-31T09:31:50.052Z"
         }
       ]
     },
