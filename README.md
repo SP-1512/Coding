@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 175 | 146 | 26 | 3 |
+| 176 | 147 | 26 | 3 |
 
 ## Activity
 
@@ -29,15 +29,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 82 | 47% |
-| Math | 57 | 33% |
-| String | 45 | 26% |
+| Math | 57 | 32% |
+| String | 46 | 26% |
 | Hash Table | 33 | 19% |
 | Sorting | 31 | 18% |
 | Two Pointers | 24 | 14% |
@@ -91,7 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 31 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 45 |
+| [String](Topics/string/) | 46 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 24 |
