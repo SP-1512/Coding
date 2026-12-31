@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T09:23:58.465Z",
+  "updatedAt": "2026-12-31T06:04:18.971Z",
   "problems": [
     {
       "frontendId": "28",
@@ -624,6 +624,26 @@
           "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.py",
           "sha": "f4e4b3a3f77219fff5bc80d07b8dcce51e0f73ae",
           "lastSyncedAt": "2026-10-21T07:24:20.381Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "1844-replace-all-digits-with-characters/",
+      "readmePath": "1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1844-replace-all-digits-with-characters.py",
+          "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.py",
+          "sha": "97251e9372ef254dc5c5174b5463e93049df31f2",
+          "lastSyncedAt": "2026-12-31T06:04:18.971Z"
         }
       ]
     },
