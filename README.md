@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 176 | 147 | 26 | 3 |
+| 178 | 149 | 26 | 3 |
 
 ## Activity
 
@@ -29,28 +29,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-27 | 1 |
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 47% |
-| Math | 57 | 32% |
+| Array | 84 | 47% |
+| Math | 58 | 33% |
 | String | 46 | 26% |
 | Hash Table | 33 | 19% |
-| Sorting | 31 | 18% |
-| Two Pointers | 24 | 14% |
+| Sorting | 33 | 19% |
+| Two Pointers | 24 | 13% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
 | Counting | 12 | 7% |
-| Bit Manipulation | 8 | 5% |
+| Bit Manipulation | 8 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 83 |
+| [Array](Topics/array/) | 85 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -74,7 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 33 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 57 |
+| [Math](Topics/math/) | 58 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 6 |
@@ -89,7 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 31 |
+| [Sorting](Topics/sorting/) | 33 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 46 |
 | [String Matching](Topics/string-matching/) | 3 |
