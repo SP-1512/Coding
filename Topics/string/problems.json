@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T06:04:18.971Z",
+  "updatedAt": "2026-12-31T06:21:46.579Z",
   "problems": [
     {
       "frontendId": "28",
@@ -764,6 +764,26 @@
           "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.py",
           "sha": "99cdb36e7eba014ea75acd56021a936bd22b25b3",
           "lastSyncedAt": "2026-12-14T08:56:55.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2710",
+      "title": "Remove Trailing Zeros From a String",
+      "slug": "remove-trailing-zeros-from-a-string",
+      "problemName": "2710-remove-trailing-zeros-from-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-trailing-zeros-from-a-string/",
+      "folderPath": "2710-remove-trailing-zeros-from-a-string/",
+      "readmePath": "2710-remove-trailing-zeros-from-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2710-remove-trailing-zeros-from-a-string.py",
+          "path": "2710-remove-trailing-zeros-from-a-string/2710-remove-trailing-zeros-from-a-string.py",
+          "sha": "86ec9fc9e75ff2ce2c5b27ed76c612f049f9557b",
+          "lastSyncedAt": "2026-12-31T06:21:46.579Z"
         }
       ]
     },
