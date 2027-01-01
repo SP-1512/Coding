@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T10:47:48.269Z",
+  "updatedAt": "2027-01-01T08:45:49.738Z",
   "problems": [
     {
       "frontendId": "28",
@@ -884,6 +884,26 @@
           "path": "3248-snake-in-matrix/3248-snake-in-matrix.py",
           "sha": "5d0363d5f30114437fdf5e98db917014cbe2d9d0",
           "lastSyncedAt": "2026-12-14T09:12:55.026Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3340",
+      "title": "Check Balanced String",
+      "slug": "check-balanced-string",
+      "problemName": "3340-check-balanced-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-balanced-string/",
+      "folderPath": "3340-check-balanced-string/",
+      "readmePath": "3340-check-balanced-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3340-check-balanced-string.py",
+          "path": "3340-check-balanced-string/3340-check-balanced-string.py",
+          "sha": "90f46fb5d65c79ebcfabca7d33770e28ab905421",
+          "lastSyncedAt": "2027-01-01T08:45:49.738Z"
         }
       ]
     },
