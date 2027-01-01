@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 182 | 152 | 27 | 3 |
+| 183 | 153 | 27 | 3 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-29 | 7 |
 | 2026-12-30 | 8 |
 | 2026-12-31 | 8 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 86 | 47% |
+| Array | 87 | 48% |
 | Math | 58 | 32% |
 | String | 48 | 26% |
 | Sorting | 35 | 19% |
 | Hash Table | 34 | 19% |
-| Two Pointers | 26 | 14% |
+| Two Pointers | 27 | 15% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
 | Counting | 12 | 7% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 87 |
+| [Array](Topics/array/) | 88 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -95,6 +95,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [String](Topics/string/) | 48 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 26 |
+| [Two Pointers](Topics/two-pointers/) | 27 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
