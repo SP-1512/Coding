@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T09:13:15.518Z",
+  "updatedAt": "2027-01-02T10:44:50.441Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "ad06b688181775b399605bf00d10477d85a7717c",
           "lastSyncedAt": "2026-10-21T07:29:27.838Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "0219-contains-duplicate-ii/",
+      "readmePath": "0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0219-contains-duplicate-ii.py",
+          "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
+          "sha": "3b3221647a538c369b2d928bf72bb2231ab6b7ff",
+          "lastSyncedAt": "2027-01-02T10:44:50.441Z"
         }
       ]
     },
