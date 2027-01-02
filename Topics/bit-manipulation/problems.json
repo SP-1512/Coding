@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-30T09:06:06.541Z",
+  "updatedAt": "2027-01-02T10:21:38.281Z",
   "problems": [
     {
       "frontendId": "190",
@@ -104,6 +104,26 @@
           "path": "0342-power-of-four/0342-power-of-four.py",
           "sha": "7f3b72691f9408dec70f1680ae7ed8862d7e3634",
           "lastSyncedAt": "2026-10-21T07:24:30.012Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "405",
+      "title": "Convert a Number to Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "problemName": "0405-convert-a-number-to-hexadecimal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/",
+      "folderPath": "0405-convert-a-number-to-hexadecimal/",
+      "readmePath": "0405-convert-a-number-to-hexadecimal/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0405-convert-a-number-to-hexadecimal.py",
+          "path": "0405-convert-a-number-to-hexadecimal/0405-convert-a-number-to-hexadecimal.py",
+          "sha": "d7cb3a140cae4fb7b52d6f10221d06b4bf606280",
+          "lastSyncedAt": "2027-01-02T10:21:38.281Z"
         }
       ]
     },
