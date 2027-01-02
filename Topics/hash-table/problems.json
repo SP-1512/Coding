@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-02T10:44:50.441Z",
+  "updatedAt": "2027-01-02T18:43:34.685Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.py",
           "sha": "f32508e4e119a27ed893ab32e0e9509eab091a99",
           "lastSyncedAt": "2026-10-21T07:27:32.331Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "1796-second-largest-digit-in-a-string/",
+      "readmePath": "1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1796-second-largest-digit-in-a-string.py",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.py",
+          "sha": "e63472b68210149ede3c843e7dedfcd8e44ec01c",
+          "lastSyncedAt": "2027-01-02T18:43:34.685Z"
         }
       ]
     },
