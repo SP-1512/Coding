@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 183 | 153 | 27 | 3 |
+| 184 | 154 | 27 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 15 days | 51 |
+| 5 days | 15 days | 52 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-27 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 2 |
 | 2026-12-11 | 5 |
@@ -30,21 +29,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-30 | 8 |
 | 2026-12-31 | 8 |
 | 2027-01-01 | 2 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 87 | 48% |
-| Math | 58 | 32% |
-| String | 48 | 26% |
+| Array | 87 | 47% |
+| Math | 59 | 32% |
+| String | 49 | 27% |
 | Sorting | 35 | 19% |
-| Hash Table | 34 | 19% |
+| Hash Table | 34 | 18% |
 | Two Pointers | 27 | 15% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
 | Counting | 12 | 7% |
-| Bit Manipulation | 8 | 4% |
+| Bit Manipulation | 9 | 5% |
 
 ## Topics
 
@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [Array](Topics/array/) | 88 |
 | [Binary Search](Topics/binary-search/) | 6 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
@@ -74,7 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 58 |
+| [Math](Topics/math/) | 59 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 6 |
@@ -92,7 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 35 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 48 |
+| [String](Topics/string/) | 49 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 27 |
