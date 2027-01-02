@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 184 | 154 | 27 | 3 |
+| 185 | 155 | 27 | 3 |
 
 ## Activity
 
@@ -29,28 +29,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-30 | 8 |
 | 2026-12-31 | 8 |
 | 2027-01-01 | 2 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 87 | 47% |
+| Array | 88 | 48% |
 | Math | 59 | 32% |
-| String | 49 | 27% |
+| String | 49 | 26% |
+| Hash Table | 35 | 19% |
 | Sorting | 35 | 19% |
-| Hash Table | 34 | 18% |
 | Two Pointers | 27 | 15% |
 | Simulation | 20 | 11% |
 | Database | 13 | 7% |
-| Counting | 12 | 7% |
+| Counting | 12 | 6% |
 | Bit Manipulation | 9 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 88 |
+| [Array](Topics/array/) | 89 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 9 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -71,7 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 34 |
+| [Hash Table](Topics/hash-table/) | 35 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Math](Topics/math/) | 59 |
@@ -89,7 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 20 |
-| [Sliding Window](Topics/sliding-window/) | 1 |
+| [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 35 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 49 |
